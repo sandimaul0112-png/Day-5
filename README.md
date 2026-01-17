@@ -46,3 +46,13 @@ NEXT_PUBLIC_BACKEND_URL=https://simple-dapp-avalanche.up.railway.app
 *Backend*
 RPC_URL=https://api.avax-test.network/ext/bc/C/rpc
 CONTRACT_ADDRESS=0x...
+"Submission of Homework Day 5"
+Link deployment smart contract:
+https://testnet.snowtrace.io/address/0x...
+
+Link deployment backend:
+https://simple-dapp-backend.up.railway.app
+
+Link deployment frontend:
+https://simple-dapp-avalanche.vercel.app
+
